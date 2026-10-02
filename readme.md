@@ -9,7 +9,6 @@ O material demonstra, de forma comparativa e aplicada, como diferentes **estrat�
 ## 👩‍🎓 Informações Acadêmicas
 
 * **Autora:** Yara Xavier de Sousa
-* **Matrícula:** 211015473
 * **Curso / Disciplina:** Inteligência Artificial
 * **Instituição:** Universidade de Brasília (UnB)
 * **Ano:** 2025
